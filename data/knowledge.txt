@@ -1,0 +1,46 @@
+SHOPMATE DEMO STORE KNOWLEDGE
+
+IMPORTANT: This is sample/demo store data. Replace it with your real product catalogue and actual policies before using the chatbot with customers.
+
+PRODUCT CATALOGUE
+1. SoundBeat Wireless Headphones
+   Category: Audio
+   Price: ₹2,499
+   Features: Bluetooth connectivity, over-ear design, built-in microphone, up to 20 hours of advertised battery life.
+   Colour options: Black, Blue.
+
+2. NovaBuds Earbuds
+   Category: Audio
+   Price: ₹1,499
+   Features: True wireless earbuds, charging case, touch controls, built-in microphone.
+   Colour options: White, Black.
+
+3. PixelPro Smartphone (Demo Product)
+   Category: Smartphones
+   Price: ₹14,999
+   Features: 128 GB storage, 6.5-inch display, dual rear camera.
+   Colour options: Graphite, Mint.
+
+4. WorkMate Laptop (Demo Product)
+   Category: Laptops
+   Price: ₹42,999
+   Features: 8 GB RAM, 512 GB SSD, 14-inch display.
+   Colour options: Silver.
+
+STORE POLICIES (DEMO)
+- Return window: Customers may request a return within 7 days of delivery for eligible products.
+- Return condition: Product should be unused and returned with original packaging and accessories. Eligibility can vary by product.
+- Refund timing: After an eligible return is received and approved, the demo policy estimates 5-7 business days for the refund to be processed. Actual bank posting time may vary.
+- Delivery: The demo store does not provide live delivery estimates in this sample project. Ask the customer to check the order confirmation or contact store support.
+- Order tracking: This demo app is not connected to an order-management system. It cannot look up live order status. Ask the customer to contact store support with their order ID.
+- Payments: The demo app cannot accept payments or place orders.
+
+SUPPORT
+- Support email: support@example.com (demo address; replace before real use)
+- Support hours: Monday to Saturday, 10:00 AM to 6:00 PM (demo information).
+
+ASSISTANT GUIDANCE
+- Recommend products only from this catalogue.
+- If a customer gives a budget, suggest catalogue products at or below that budget when possible.
+- If no matching product is listed, explain that the catalogue does not currently show a match.
+- Never claim that a product is in stock; inventory information is not included.
